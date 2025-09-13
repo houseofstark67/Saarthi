@@ -1,0 +1,90 @@
+import { StyleSheet } from "react-native";
+import { BRAND_COLORS, COLORS } from "../colors";
+import { FONT_FAMILY } from "../fonts";
+
+export const loginStyles = StyleSheet.create({
+  container: { flex: 1, backgroundColor: COLORS.cardBg },
+  scrollContent: { paddingBottom: 20 },
+  headerWrapper: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+    paddingBottom: 20,
+  },
+  headerText: {
+    fontSize: 18,
+    fontWeight: "600",
+    color: BRAND_COLORS.dark,
+    fontFamily: FONT_FAMILY.regular,
+  },
+  title: {
+    fontSize: 24,
+    fontWeight: "bold",
+    color: BRAND_COLORS.dark,
+    marginBottom: 8,
+    fontFamily: FONT_FAMILY.regular,
+  },
+  subtitle: {
+    fontSize: 16,
+    color: "#64748b",
+    marginBottom: 30,
+    fontFamily: FONT_FAMILY.regular,
+  },
+  label: {
+    fontSize: 16,
+    fontWeight: "500",
+    color: BRAND_COLORS.subtext,
+    marginBottom: 8,
+    fontFamily: FONT_FAMILY.regular,
+  },
+  inputWrapper: {
+    flexDirection: "row",
+    alignItems: "center",
+    backgroundColor: COLORS.inputBg,
+    borderRadius: 12,
+    paddingHorizontal: 15,
+    paddingVertical: 15,
+    borderWidth: 1,
+    borderColor: "#e2e8f0",
+    marginBottom: 20,
+  },
+  input: {
+    flex: 1,
+    marginLeft: 12,
+    fontSize: 16,
+    color: BRAND_COLORS.dark,
+    fontFamily: FONT_FAMILY.regular,
+  },
+  passwordToggle: { marginLeft: 10 },
+  rememberWrapper: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    alignItems: "center",
+    marginBottom: 30,
+  },
+  checkboxWrapper: { flexDirection: "row", alignItems: "center" },
+  checkbox: {
+    width: 20,
+    height: 20,
+    borderRadius: 4,
+    borderWidth: 2,
+    marginRight: 8,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  submitButton: {
+    paddingVertical: 16,
+    borderRadius: 12,
+    alignItems: "center",
+    marginBottom: 20,
+  },
+  submitText: {
+    color: "#fff",
+    fontSize: 16,
+    fontWeight: "600",
+    fontFamily: FONT_FAMILY.regular,
+  },
+  switchWrapper: { flexDirection: "row", justifyContent: "center", alignItems: "center" },
+  switchText: { fontSize: 14, color: "#64748b", marginRight: 5, fontFamily: FONT_FAMILY.regular },
+  switchAction: { fontSize: 14, color: COLORS.primary, fontWeight: "500", fontFamily: FONT_FAMILY.regular },
+});
